@@ -36,7 +36,7 @@ USB 2.0 UVC camera module, up to 1280x720 @30fps in MJPG, 120° diagonal field o
     </tr>
     <tr>
       <td>Image Color</td>
-      <td>Colours</td>
+      <td>Color</td>
     </tr>
     <tr>
       <td>Shutter type</td>
